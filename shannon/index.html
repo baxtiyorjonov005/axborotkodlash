@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="uz">
+
+<head>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "631-23BMI — Shannon–Fano demo",
+  "url": "https://your-site.netlify.app/",
+  "keywords": "631-23BMI, Shannon Fano, kodlash, kompressiya"
+}
+</script>
+
+  <meta name="description"
+    content="Shannon–Fano kodlash algoritmi uchun interaktiv sayt. Jadval, daraxt, kodlash va dekodlash.">
+  <meta name="keywords" content="Shannon Fano, kodlash, algoritm, kompressiya, axborot nazariyasi">
+  <meta name="author" content="Baxtiyorjonov Merojiddin">
+
+  <meta charset="utf-8" />
+  <meta content="width=device-width,initial-scale=1" name="viewport" />
+  </title>
+
+  <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>631-23BMI — 631-23 guruh talabasi Baxtiyorjonov Merojiddin iqboljon o'g'li</h1>
+        <p style="margin:0;color:var(--muted);font-size:13px">Axborot koslash nazariyasi fanidan tayyorlagan mustaqil
+          ishi Shannon–Fano kodlash algaritimi yordamida</p>
+      </div>
+      <div style="color:var(--muted);font-size:13px">Uzbek — HTML/CSS/JS</div>
+    </header>
+    <section class="card">
+      <label style="font-size:13px;color:var(--muted)">Matn kiriting:</label>
+      <textarea id="inputText" rows="4">shannon fano extended example</textarea>
+      <div class="controls">
+        <button class="main" id="buildBtn">Jadval yaratish</button>
+        <button class="ghost" id="encodeBtn">Kodlash</button>
+        <button class="ghost" id="decodeBtn">Dekodlash</button>
+        <button class="ghost" id="animBtn">Bosqichma-bosqich animatsiya</button>
+        <button class="ghost" id="downloadBtn">Kodlarni yuklab olish (JSON)</button>
+        <label class="ghost" style="padding:10px;border-radius:8px;cursor:pointer"><input id="fileInput"
+            style="display:none" type="file" />Fayldan yukla</label>
+        <button class="ghost" id="clearBtn">Tozalash</button>
+      </div>
+      <div class="meta">
+        <div class="pill">Belgilar: <span id="charCount">0</span></div>
+        <div class="pill">O'rtacha bit: <span id="avgBits">—</span></div>
+        <div class="pill">Kod uzunligi: <span id="encLen">—</span></div>
+      </div>
+      <div class="freqs" id="freqsArea"></div>
+    </section>
+    <aside class="card">
+      <label style="font-size:13px;color:var(--muted)">Shannon–Fano jadvali</label>
+      <div class="visual" style="padding-bottom:8px">
+        <table>
+          <thead>
+            <tr>
+              <th>Belgi</th>
+              <th>Chastota</th>
+              <th>Kodi</th>
+            </tr>
+          </thead>
+          <tbody id="codesTable"></tbody>
+        </table>
+      </div>
+      <label style="font-size:13px;color:var(--muted)">Kodlangan natija</label>
+      <div class="visual" id="encodedArea" style="font-family:monospace">—</div>
+      <label style="font-size:13px;color:var(--muted)">Dekodlangan matn</label>
+      <div class="visual" id="decodedArea">—</div>
+      <label style="font-size:13px;color:var(--muted);margin-top:8px">Daraxt ko'rinishi</label>
+      <div class="svgwrap" id="svgWrap" style="height:280px">
+        <svg height="260" id="treeSvg" width="100%" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
